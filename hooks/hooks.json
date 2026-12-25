@@ -1,0 +1,53 @@
+{
+  "description": "Checks skills, commands, connectors and risky actions before they're used",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then python3 -I \"${CLAUDE_PLUGIN_ROOT}/run.py\" guard run; else echo '{\"systemMessage\":\"Grrrds can’t check anything, because python3 is missing. Install Python, or remove this plugin.\"}'; fi",
+            "timeout": 20,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Skill|mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then python3 -I \"${CLAUDE_PLUGIN_ROOT}/run.py\" guard run; else echo '{\"systemMessage\":\"Grrrds can’t check anything, because python3 is missing. Install Python, or remove this plugin.\"}'; fi",
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then python3 -I \"${CLAUDE_PLUGIN_ROOT}/run.py\" guard run; else echo '{\"systemMessage\":\"Grrrds can’t check anything, because python3 is missing. Install Python, or remove this plugin.\"}'; fi",
+            "timeout": 20,
+            "onFailure": "block"
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if command -v python3 >/dev/null 2>&1; then python3 -I \"${CLAUDE_PLUGIN_ROOT}/run.py\" guard run; else echo '{\"systemMessage\":\"Grrrds can’t check anything, because python3 is missing. Install Python, or remove this plugin.\"}'; fi",
+            "timeout": 20
+          }
+        ]
+      }
+    ]
+  }
+}

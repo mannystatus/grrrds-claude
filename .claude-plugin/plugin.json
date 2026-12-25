@@ -1,0 +1,18 @@
+{
+  "name": "grrrds",
+  "version": "0.7.0",
+  "description": "Asks before a new skill, command or connector is used for the first time, and refuses ones with serious warning signs. Runs on your computer.",
+  "author": {
+    "name": "dotco.dev",
+    "url": "https://dotco.dev"
+  },
+  "homepage": "https://grrrds.com",
+  "repository": "https://github.com/mannystatus/grrrds-claude",
+  "license": "Apache-2.0",
+  "keywords": [
+    "security",
+    "skills",
+    "mcp",
+    "hooks"
+  ]
+}

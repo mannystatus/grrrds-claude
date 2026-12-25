@@ -18,7 +18,11 @@ If `python3` is missing, the plugin can't check anything, and Claude Code shows 
 
 ## Set up
 
-Start a new session. Grrrds shows the command that approves what you already have. Run it in your own terminal, not through Claude.
+Install it from inside Claude Code 2.1.275 or newer:
+
+    /plugin install grrrds --marketplace mannystatus/grrrds-claude
+
+Then start a new session. Grrrds shows the command that approves what you already have. Run it in your own terminal, not through Claude.
 
 ## What it does on your computer
 

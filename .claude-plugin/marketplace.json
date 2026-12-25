@@ -1,0 +1,14 @@
+{
+  "name": "grrrds",
+  "description": "Grrrds for Claude Code, by dotco.dev",
+  "owner": {
+    "name": "dotco.dev",
+    "url": "https://dotco.dev"
+  },
+  "plugins": [
+    {
+      "name": "grrrds",
+      "source": "./"
+    }
+  ]
+}

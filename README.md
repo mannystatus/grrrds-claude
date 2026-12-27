@@ -1,6 +1,6 @@
 # Grrrds for Claude Code
 
-Asks before a new skill, slash command or connector is used for the first time, and refuses ones with serious warning signs.
+Asks before a new skill, slash command, subagent or connector is used for the first time, and refuses ones with serious warning signs.
 Everything runs on your computer.
 
 - **New, with no known problems:** you're asked once. Your yes is remembered until the item changes.
@@ -26,7 +26,7 @@ Then start a new session. Grrrds shows the command that approves what you alread
 
 ## What it does on your computer
 
-- **Reads:** Claude Code's skills, commands, plugins, hooks and connector settings, and those of the open project. When you run a scan
+- **Reads:** Claude Code's skills, commands, subagents, plugins, hooks and connector settings, and those of the open project. When you run a scan
   yourself, also those of other AI apps, your code editors' extensions, and version records. It never opens `.env` or sign-in files.
 - **Writes:** only its own folder, `~/.grrrds`: approvals, daily totals, and a log of tool names and reasons. Not your messages or files.
 - **Runs programs:** never from a hook. A scan that you start may ask installed programs for their version.

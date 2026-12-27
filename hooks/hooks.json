@@ -16,7 +16,7 @@
     ],
     "PostToolUse": [
       {
-        "matcher": "Skill|mcp__.*",
+        "matcher": "Skill|Agent|Task|mcp__.*",
         "hooks": [
           {
             "type": "command",

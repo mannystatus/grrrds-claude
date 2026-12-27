@@ -1,6 +1,6 @@
 {
   "name": "grrrds",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "description": "Asks before a new skill, command or connector is used for the first time, and refuses ones with serious warning signs. Runs on your computer.",
   "author": {
     "name": "dotco.dev",
